@@ -9,7 +9,7 @@ export function Contact() {
         <div className="text-center mb-12">
           <h2 className="mb-4">Let's Work Together</h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+           I’m always open to new projects, fresh ideas, and opportunities where creativity and purpose come together to build something great.
           </p>
         </div>
 
